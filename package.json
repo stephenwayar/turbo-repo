@@ -2,9 +2,13 @@
   "name": "turborepo-frontend-services",
   "private": true,
   "scripts": {
-    "build": "turbo build",
-    "dev": "turbo dev",
+    "build": "node init && turbo build",
+    "dev": "node init && turbo dev",
+    "dev:docs": "node init && turbo run dev --filter=docs...",
+    "dev:web": "node init && turbo run dev --filter=web...",
     "lint": "turbo lint",
+    "lint:docs": "turbo lint --filter=docs...",
+    "lint:web": "turbo lint --filter=web...",
     "format": "prettier --write \"**/*.{ts,tsx,md}\""
   },
   "devDependencies": {
